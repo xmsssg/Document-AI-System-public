@@ -339,6 +339,7 @@ docker compose down
 ## 联系方式
 
 欢迎通过微信交流项目、试用反馈或合作需求。
+QQ交流群:340596062
 
 <p align="center">
   <img src="docs/assets/contact/wechat.jpg" alt="微信联系方式" width="320">
